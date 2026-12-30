@@ -6,7 +6,7 @@
  * Where each goes is `STREET_ITEMS` in layout.js, which also keeps people from
  * walking through them.
  */
-import { STREET } from 'madness-engine/scenery/street';
+import { STREET } from 'madness-classics/scenery/street';
 import { STREET_ITEMS } from './layout.js';
 
 /** How much coarser than sculpted each is meshed: they are seen from across the street, and there are only a few. */

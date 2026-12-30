@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { STREET } from 'madness-engine/scenery/street';
+import { STREET } from 'madness-classics/scenery/street';
 import { STREETSCAPE, STREET_MODELS } from '../src/streetscape.js';
 import { SIDEWALK, SIDEWALK_SPAWN, SIDEWALK_EXITS, DOOR_IN, CHECKOUT, FRONT_DOOR, planWalkRoute, pointOnRoute } from '../src/layout.js';
 

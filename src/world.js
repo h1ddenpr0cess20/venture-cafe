@@ -2,9 +2,9 @@ import * as GFX from 'madness-engine/gfx';
 import { createStage } from 'madness-engine/stage';
 import { createView } from 'madness-engine/view';
 import { bake as legacyBake } from 'madness-engine/models/legacy-bake';
-import { floorTexture, wallTexture } from 'madness-engine/textures/venue';
-import { paintRoom } from 'madness-engine/textures/rooms/town';
-import { paintSky } from 'madness-engine/textures/skies/haze';
+import { floorTexture, wallTexture } from 'madness-classics/textures/venue';
+import { paintRoom } from 'madness-classics/textures/rooms/town';
+import { paintSky } from 'madness-classics/textures/skies/haze';
 import { screenMovementToWorld, startsCameraDrag, holdsCameraDrag, endsCameraDrag } from './controls.js';
 import { STAFF, RESIDENTS, RESIDENT_BY_ID, activeFrameDelta } from './sim.js';
 import {

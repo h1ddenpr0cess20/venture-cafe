@@ -1,5 +1,5 @@
 import './style.css';
-import { createAudio } from 'madness-engine/audio';
+import { createAudio } from 'madness-classics/audio';
 import {
   INGREDIENTS, INGREDIENT_BY_ID, STAFF, createGameState, money, productNow, activeFrameDelta,
   openIngredients, isOpen, getStoreLevel, getStoreLevelProgress, pantryQuantity, expiredQuantity, oldestLot, recipeCost,
